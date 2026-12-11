@@ -1,0 +1,18 @@
+{
+  "claim_id": "CLM-SYN-004",
+  "decision": "not_covered",
+  "route": "automatic",
+  "fraud_score": 0.15,
+  "fraud_risk": "low",
+  "fraud_signals": [
+    "amount_mismatch_weak"
+  ],
+  "eligible_amount_eur": null,
+  "citations": [
+    "C-02"
+  ],
+  "confidence": 0.9,
+  "needs_human_review": false,
+  "explanation": "Not covered: mechanical_failure is excluded from collision_damage coverage.",
+  "error_states": []
+}

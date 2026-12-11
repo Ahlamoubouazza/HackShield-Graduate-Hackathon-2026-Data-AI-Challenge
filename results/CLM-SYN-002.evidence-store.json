@@ -1,0 +1,142 @@
+{
+  "claim_id": "CLM-SYN-002",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-002",
+      "claim": "incident.date: 2026-11-20",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.date",
+        "value": "2026-11-20"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-002",
+      "claim": "incident.type: collision",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.type",
+        "value": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-002",
+      "claim": "incident.description: Front impact at low speed.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.description",
+        "value": "Front impact at low speed."
+      }
+    },
+    {
+      "evidence_id": "ev-form-declared-amount",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-002",
+      "claim": "estimated_amount_eur: 4200.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "estimated_amount_eur",
+        "value": 4200.0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-from",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-002",
+      "claim": "effective_from: 2026-01-01",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_from",
+        "value": "2026-01-01"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-to",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-002",
+      "claim": "effective_to: 2026-12-31",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_to",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-coverage",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-002",
+      "claim": "coverage: ['collision_damage', 'theft', 'glass']",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "coverage",
+        "value": [
+          "collision_damage",
+          "theft",
+          "glass"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-002",
+      "claim": "deductible_eur: 500.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "deductible_eur",
+        "value": 500.0
+      }
+    },
+    {
+      "evidence_id": "ev-image-present",
+      "source_type": "image",
+      "source_ref": "damage-front-bumper.svg",
+      "claim": "damage_photo_present: True",
+      "confidence": 0.95,
+      "attributes": {
+        "field": "damage_photo_present",
+        "value": true
+      }
+    },
+    {
+      "evidence_id": "ev-image-damage-zone",
+      "source_type": "image",
+      "source_ref": "damage-front-bumper.svg",
+      "claim": "damage_zone: front",
+      "confidence": 0.6,
+      "attributes": {
+        "field": "damage_zone",
+        "value": "front"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-03",
+      "source_type": "contract",
+      "source_ref": "C-03",
+      "claim": "Evidence requirement: The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Evidence requirement",
+        "value": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+        "clause_id": "C-03"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0,
+    "signals": []
+  },
+  "consistency": {
+    "status": "ambiguous",
+    "issues": [
+      "a document or photo is missing"
+    ]
+  }
+}

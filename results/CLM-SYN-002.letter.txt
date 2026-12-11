@@ -1,0 +1,15 @@
+VeriClaim Mutual - DRAFT letter (for adjuster approval)
+Claim: CLM-SYN-002
+Incident date: 2026-11-20
+
+Dear policyholder,
+
+We need a little more information to complete your claim. A claims specialist will review your file and may ask for additional documents. Reason: Human review required: missing evidence: repair estimate (clause C-03).
+
+Contract clauses relied upon:
+- C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.
+
+Evidence references: C-03
+
+Sincerely,
+VeriClaim Mutual claims team (synthetic example - fictional insurer)

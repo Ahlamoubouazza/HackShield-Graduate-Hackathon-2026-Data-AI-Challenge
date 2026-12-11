@@ -1,0 +1,25 @@
+{
+  "claim_id": "CLM-SYN-003",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud_score": 0.85,
+  "fraud_risk": "high",
+  "fraud_signals": [
+    "amount_mismatch_strong",
+    "hedged_narrative",
+    "severity_vs_estimate"
+  ],
+  "eligible_amount_eur": null,
+  "citations": [
+    "C-01",
+    "C-05",
+    "C-04",
+    "ev-fraud-signal-amount_mismatch_strong",
+    "ev-fraud-signal-hedged_narrative",
+    "ev-fraud-signal-severity_vs_estimate"
+  ],
+  "confidence": 0.75,
+  "needs_human_review": true,
+  "explanation": "Material contradictions require a fraud review (clause C-04). Signals: declared 9800 EUR vs estimate 1850 EUR (x5.3); description uses unverifiable wording: alleged, overnight; description claims severe damage but the estimate is only 1850 EUR. These are indicators, not proof of fraud.",
+  "error_states": []
+}

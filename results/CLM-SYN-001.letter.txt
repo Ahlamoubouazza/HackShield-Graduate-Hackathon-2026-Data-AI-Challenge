@@ -1,0 +1,17 @@
+VeriClaim Mutual - DRAFT letter (for adjuster approval)
+Claim: CLM-SYN-001
+Incident date: 2026-11-17
+
+Dear policyholder,
+
+We have reviewed your claim and it is accepted under your collision damage coverage.
+Repair estimate: 1850 EUR. Deductible: 300 EUR. Amount we will settle: 1550 EUR.
+
+Contract clauses relied upon:
+- C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.
+- C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.
+
+Evidence references: C-01, C-05, ev-form-incident-date, ev-estimate-amount
+
+Sincerely,
+VeriClaim Mutual claims team (synthetic example - fictional insurer)

@@ -1,0 +1,16 @@
+VeriClaim Mutual - DRAFT letter (for adjuster approval)
+Claim: CLM-SYN-004
+Incident date: 2026-11-28
+
+Dear policyholder,
+
+We have reviewed your claim and regret that it cannot be accepted: Not covered: mechanical_failure is excluded from collision_damage coverage.
+You may contact us if you believe a fact was misunderstood.
+
+Contract clauses relied upon:
+- C-02 (Mechanical failure): Mechanical failure without an insured collision is excluded from `collision_damage` coverage.
+
+Evidence references: C-02
+
+Sincerely,
+VeriClaim Mutual claims team (synthetic example - fictional insurer)

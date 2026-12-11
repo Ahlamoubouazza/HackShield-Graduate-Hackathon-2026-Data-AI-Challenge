@@ -1,0 +1,154 @@
+{
+  "claim_id": "CLM-SYN-004",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-004",
+      "claim": "incident.date: 2026-11-28",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.date",
+        "value": "2026-11-28"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-004",
+      "claim": "incident.type: mechanical_failure",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.type",
+        "value": "mechanical_failure"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-004",
+      "claim": "incident.description: Engine failure without a collision.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.description",
+        "value": "Engine failure without a collision."
+      }
+    },
+    {
+      "evidence_id": "ev-form-declared-amount",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-004",
+      "claim": "estimated_amount_eur: 3100.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "estimated_amount_eur",
+        "value": 3100.0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-from",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004",
+      "claim": "effective_from: 2026-01-01",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_from",
+        "value": "2026-01-01"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-to",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004",
+      "claim": "effective_to: 2026-12-31",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_to",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-coverage",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004",
+      "claim": "coverage: ['third_party_liability']",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "coverage",
+        "value": [
+          "third_party_liability"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004",
+      "claim": "deductible_eur: 0.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "deductible_eur",
+        "value": 0.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-amount",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "total_amount_eur: 1850.0",
+      "confidence": 0.9,
+      "attributes": {
+        "field": "total_amount_eur",
+        "value": 1850.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-date",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "document_date: 2026-11-18",
+      "confidence": 0.8,
+      "attributes": {
+        "field": "document_date",
+        "value": "2026-11-18"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-02",
+      "source_type": "contract",
+      "source_ref": "C-02",
+      "claim": "Mechanical failure: Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Mechanical failure",
+        "value": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+        "clause_id": "C-02"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-04",
+      "source_type": "contract",
+      "source_ref": "C-04",
+      "claim": "Fraud review: Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Fraud review",
+        "value": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "clause_id": "C-04"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.15,
+    "signals": [
+      "amount_mismatch_weak: declared 3100 EUR vs estimate 1850 EUR (x1.7)"
+    ]
+  },
+  "consistency": {
+    "status": "ambiguous",
+    "issues": [
+      "a document or photo is missing"
+    ]
+  }
+}

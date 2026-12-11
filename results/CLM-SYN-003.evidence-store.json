@@ -1,0 +1,191 @@
+{
+  "claim_id": "CLM-SYN-003",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-003",
+      "claim": "incident.date: 2026-11-25",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.date",
+        "value": "2026-11-25"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-003",
+      "claim": "incident.type: collision",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.type",
+        "value": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-003",
+      "claim": "incident.description: Major damage reported after an alleged overnight incident.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.description",
+        "value": "Major damage reported after an alleged overnight incident."
+      }
+    },
+    {
+      "evidence_id": "ev-form-declared-amount",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-003",
+      "claim": "estimated_amount_eur: 9800.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "estimated_amount_eur",
+        "value": 9800.0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-from",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-003",
+      "claim": "effective_from: 2026-06-01",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_from",
+        "value": "2026-06-01"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-to",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-003",
+      "claim": "effective_to: 2026-12-31",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_to",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-coverage",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-003",
+      "claim": "coverage: ['collision_damage']",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "coverage",
+        "value": [
+          "collision_damage"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-003",
+      "claim": "deductible_eur: 750.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "deductible_eur",
+        "value": 750.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-amount",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "total_amount_eur: 1850.0",
+      "confidence": 0.9,
+      "attributes": {
+        "field": "total_amount_eur",
+        "value": 1850.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-date",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "document_date: 2026-11-18",
+      "confidence": 0.8,
+      "attributes": {
+        "field": "document_date",
+        "value": "2026-11-18"
+      }
+    },
+    {
+      "evidence_id": "ev-image-present",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg",
+      "claim": "damage_photo_present: True",
+      "confidence": 0.95,
+      "attributes": {
+        "field": "damage_photo_present",
+        "value": true
+      }
+    },
+    {
+      "evidence_id": "ev-image-damage-zone",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg",
+      "claim": "damage_zone: side",
+      "confidence": 0.6,
+      "attributes": {
+        "field": "damage_zone",
+        "value": "side"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-01",
+      "source_type": "contract",
+      "source_ref": "C-01",
+      "claim": "Collision damage: Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Collision damage",
+        "value": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "clause_id": "C-01"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-05",
+      "source_type": "contract",
+      "source_ref": "C-05",
+      "claim": "Deductible: When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Deductible",
+        "value": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "clause_id": "C-05"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-04",
+      "source_type": "contract",
+      "source_ref": "C-04",
+      "claim": "Fraud review: Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Fraud review",
+        "value": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+        "clause_id": "C-04"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.85,
+    "signals": [
+      "amount_mismatch_strong: declared 9800 EUR vs estimate 1850 EUR (x5.3)",
+      "hedged_narrative: description uses unverifiable wording: alleged, overnight",
+      "severity_vs_estimate: description claims severe damage but the estimate is only 1850 EUR"
+    ]
+  },
+  "consistency": {
+    "status": "inconsistent",
+    "issues": [
+      "amount_mismatch_strong: declared 9800 EUR vs estimate 1850 EUR (x5.3)",
+      "severity_vs_estimate: description claims severe damage but the estimate is only 1850 EUR"
+    ]
+  }
+}

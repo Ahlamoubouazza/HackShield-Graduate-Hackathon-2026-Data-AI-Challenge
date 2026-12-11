@@ -1,0 +1,174 @@
+{
+  "claim_id": "CLM-SYN-001",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-001",
+      "claim": "incident.date: 2026-11-17",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.date",
+        "value": "2026-11-17"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-001",
+      "claim": "incident.type: collision",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.type",
+        "value": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-001",
+      "claim": "incident.description: Lateral impact while parking.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "incident.description",
+        "value": "Lateral impact while parking."
+      }
+    },
+    {
+      "evidence_id": "ev-form-declared-amount",
+      "source_type": "form",
+      "source_ref": "CLM-SYN-001",
+      "claim": "estimated_amount_eur: 1850.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "estimated_amount_eur",
+        "value": 1850.0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-from",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-001",
+      "claim": "effective_from: 2026-01-01",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_from",
+        "value": "2026-01-01"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-effective-to",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-001",
+      "claim": "effective_to: 2026-12-31",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "effective_to",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "evidence_id": "ev-policy-coverage",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-001",
+      "claim": "coverage: ['collision_damage', 'theft', 'glass']",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "coverage",
+        "value": [
+          "collision_damage",
+          "theft",
+          "glass"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-001",
+      "claim": "deductible_eur: 300.0",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "deductible_eur",
+        "value": 300.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-amount",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "total_amount_eur: 1850.0",
+      "confidence": 0.9,
+      "attributes": {
+        "field": "total_amount_eur",
+        "value": 1850.0
+      }
+    },
+    {
+      "evidence_id": "ev-estimate-date",
+      "source_type": "pdf",
+      "source_ref": "repair-estimate.txt",
+      "claim": "document_date: 2026-11-18",
+      "confidence": 0.8,
+      "attributes": {
+        "field": "document_date",
+        "value": "2026-11-18"
+      }
+    },
+    {
+      "evidence_id": "ev-image-present",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg",
+      "claim": "damage_photo_present: True",
+      "confidence": 0.95,
+      "attributes": {
+        "field": "damage_photo_present",
+        "value": true
+      }
+    },
+    {
+      "evidence_id": "ev-image-damage-zone",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg",
+      "claim": "damage_zone: side",
+      "confidence": 0.6,
+      "attributes": {
+        "field": "damage_zone",
+        "value": "side"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-01",
+      "source_type": "contract",
+      "source_ref": "C-01",
+      "claim": "Collision damage: Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Collision damage",
+        "value": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+        "clause_id": "C-01"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-05",
+      "source_type": "contract",
+      "source_ref": "C-05",
+      "claim": "Deductible: When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+      "confidence": 1.0,
+      "attributes": {
+        "field": "Deductible",
+        "value": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+        "clause_id": "C-05"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0,
+    "signals": []
+  },
+  "consistency": {
+    "status": "consistent",
+    "issues": []
+  }
+}

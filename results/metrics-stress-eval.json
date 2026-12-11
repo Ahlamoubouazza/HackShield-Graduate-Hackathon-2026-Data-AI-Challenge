@@ -1,0 +1,198 @@
+{
+  "dataset": "data/stress-eval",
+  "n_claims": 5,
+  "decision_accuracy": 0.6,
+  "route_accuracy": 0.6,
+  "fraud_risk_accuracy": 0.6,
+  "required_citations_recall": 0.8,
+  "citation_existence_rate": 1.0,
+  "automatic_decisions_without_citation": 0,
+  "human_review_rate": 0.6,
+  "fraud_high": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "tn": 4,
+    "precision": 1.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "unsafe_automatic": [
+    "CLM-S-01"
+  ],
+  "missed_automation": [
+    "CLM-S-02"
+  ],
+  "latency_ms": {
+    "mean": 0.14,
+    "p95": 0.144
+  },
+  "agent_failure_rate": 0.0,
+  "rows": [
+    {
+      "claim_id": "CLM-S-01",
+      "expected": {
+        "claim_id": "CLM-S-01",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-04"
+        ]
+      },
+      "got": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "fraud_score": 0.0,
+        "citations": [
+          "C-01",
+          "C-05",
+          "ev-form-incident-date",
+          "ev-estimate-amount"
+        ]
+      },
+      "decision_ok": false,
+      "route_ok": false,
+      "risk_ok": false,
+      "required_cites_ok": false,
+      "citations_exist": true,
+      "has_citation": true,
+      "human": false,
+      "latency_ms": 0.13786500000634305,
+      "agent_failures": [],
+      "error_states": []
+    },
+    {
+      "claim_id": "CLM-S-02",
+      "expected": {
+        "claim_id": "CLM-S-02",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ]
+      },
+      "got": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "medium",
+        "fraud_score": 0.45,
+        "citations": [
+          "C-01",
+          "C-05",
+          "ev-fraud-signal-amount_mismatch_strong"
+        ]
+      },
+      "decision_ok": false,
+      "route_ok": false,
+      "risk_ok": false,
+      "required_cites_ok": true,
+      "citations_exist": true,
+      "has_citation": true,
+      "human": true,
+      "latency_ms": 0.1438724999900387,
+      "agent_failures": [],
+      "error_states": []
+    },
+    {
+      "claim_id": "CLM-S-03",
+      "expected": {
+        "claim_id": "CLM-S-03",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "medium",
+        "required_citations": [
+          "C-01"
+        ]
+      },
+      "got": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "medium",
+        "fraud_score": 0.3,
+        "citations": [
+          "C-01",
+          "C-05",
+          "ev-fraud-signal-photo_vs_narrative"
+        ]
+      },
+      "decision_ok": true,
+      "route_ok": true,
+      "risk_ok": true,
+      "required_cites_ok": true,
+      "citations_exist": true,
+      "has_citation": true,
+      "human": true,
+      "latency_ms": 0.1397004999859064,
+      "agent_failures": [],
+      "error_states": []
+    },
+    {
+      "claim_id": "CLM-S-04",
+      "expected": {
+        "claim_id": "CLM-S-04",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ]
+      },
+      "got": {
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "fraud_score": 0.0,
+        "citations": [
+          "C-01",
+          "C-05",
+          "ev-form-incident-date",
+          "ev-estimate-amount"
+        ]
+      },
+      "decision_ok": true,
+      "route_ok": true,
+      "risk_ok": true,
+      "required_cites_ok": true,
+      "citations_exist": true,
+      "has_citation": true,
+      "human": false,
+      "latency_ms": 0.13442450000411554,
+      "agent_failures": [],
+      "error_states": []
+    },
+    {
+      "claim_id": "CLM-S-05",
+      "expected": {
+        "claim_id": "CLM-S-05",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": []
+      },
+      "got": {
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "fraud_score": 0.0,
+        "citations": []
+      },
+      "decision_ok": true,
+      "route_ok": true,
+      "risk_ok": true,
+      "required_cites_ok": true,
+      "citations_exist": true,
+      "has_citation": false,
+      "human": true,
+      "latency_ms": 0.14416599999123036,
+      "agent_failures": [],
+      "error_states": [
+        "extraction_failed"
+      ]
+    }
+  ]
+}
